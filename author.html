@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Author Finder</title>
+    <script src="author.js" defer></script>
+    <link rel="stylesheet" href="author.css">
+</head>
+<body>
+    <main>
+        <section>
+            <div>
+                <form id="formData" onsubmit="handlesearch()">
+                    <input type="text" name="search-word" id="search-word" placeholder="Enter the name of the author" autofocus required>
+                    <button><div id="search">&#9906;</div></button>
+                </form>
+            </div>
+        </section>
+        <section>
+            <h1>Result</h1>
+            <div id="result-container">
+                <button id="close">X</button>
+                <div id="result-content"></div>
+            </div>
+            <div id="result"></div>
+        </section>
+    </main>
+</body>
+</html>
